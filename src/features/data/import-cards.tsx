@@ -80,7 +80,7 @@ function AddSurveyModal({
               value={label}
               onChange={(e) => setLabel(e.target.value)}
               placeholder="e.g. Sullivan Cotter APP"
-              className="mt-1 w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-green-600"
+              className="mt-1 w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
             />
             {derivedId && (
               <p className="mt-1 text-xs text-slate-500">ID: {derivedId}</p>
@@ -469,7 +469,7 @@ export function ImportCards(_props: ImportCardsProps = {}) {
                   loadDemoData();
                   navigateToDataBrowser('provider');
                 }}
-                className="font-medium text-[var(--meritly-green)] underline-offset-2 hover:text-[var(--meritly-green-dark)] hover:underline"
+                className="font-medium text-indigo-600 underline-offset-2 hover:text-indigo-800 hover:underline"
                 title="Loads bundled sample providers, market surveys, and evaluations."
               >
                 Load sample data
@@ -531,12 +531,12 @@ export function ImportCards(_props: ImportCardsProps = {}) {
                     setActiveWizard(tile.type);
                   }
                 }}
-                className="group flex min-h-0 flex-1 gap-3.5 p-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-green-500/40"
+                className="group flex min-h-0 flex-1 gap-3.5 p-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-500/40"
               >
                 <div className="import-tile-icon">{tile.icon}</div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
-                    <p className="text-base font-semibold text-slate-900 transition-colors group-hover:text-[var(--meritly-green-dark)]">
+                    <p className="text-base font-semibold text-slate-900 transition-colors group-hover:text-indigo-800">
                       {tile.title}
                     </p>
                     <div className="flex shrink-0 items-center gap-1.5">
@@ -545,7 +545,7 @@ export function ImportCards(_props: ImportCardsProps = {}) {
                         <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" aria-hidden />
                       </span>
                       <ChevronRight
-                        className="h-4 w-4 text-slate-300 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-[var(--meritly-green)]"
+                        className="h-4 w-4 text-slate-300 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-indigo-600"
                         aria-hidden
                       />
                     </div>
@@ -600,7 +600,7 @@ export function ImportCards(_props: ImportCardsProps = {}) {
                   onKeyDown={(e) => e.stopPropagation()}
                   placeholder="Search surveys…"
                   aria-label="Search surveys"
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 transition-colors focus:border-green-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-green-600/20"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 transition-colors focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
                 />
               </div>
             </div>
@@ -625,13 +625,13 @@ export function ImportCards(_props: ImportCardsProps = {}) {
                         }}
                         className={`group flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-left text-sm transition-colors ${
                           isSelected
-                            ? 'bg-green-50 text-green-800 font-medium'
+                            ? 'bg-indigo-50 text-indigo-800 font-medium'
                             : 'text-slate-700 hover:bg-slate-100'
                         }`}
                       >
                         <span className="truncate">{getSurveyLabel(id, surveyMetadata)}</span>
                         {isSelected ? (
-                          <svg className="w-4 h-4 shrink-0 text-green-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.5}>
+                          <svg className="w-4 h-4 shrink-0 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.5}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="m5 13 4 4L19 7" />
                           </svg>
                         ) : (
@@ -652,7 +652,7 @@ export function ImportCards(_props: ImportCardsProps = {}) {
                   setSurveyPickerOpen(false);
                   setAddSurveyModalOpen(true);
                 }}
-                className="inline-flex items-center gap-1.5 text-sm font-medium text-green-700 hover:text-green-800 transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 hover:text-indigo-800 transition-colors"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m8-8H4" />

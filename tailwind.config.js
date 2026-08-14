@@ -6,8 +6,8 @@ export default {
     extend: {
       fontFamily: {
         meritly: ['Outfit', 'sans-serif'],
-        sans: ['Geist Variable', 'Plus Jakarta Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        heading: ['Geist Variable', 'Plus Jakarta Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['Plus Jakarta Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        heading: ['Plus Jakarta Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       colors: {
         'meritly-green': '#15803d',

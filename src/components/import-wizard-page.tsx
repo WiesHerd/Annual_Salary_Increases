@@ -23,7 +23,7 @@ export function ImportWizardPage({ title, subtitle, onBack, children }: ImportWi
             variant="ghost"
             size="sm"
             onClick={onBack}
-            className="-ml-2 shrink-0 gap-1.5 text-slate-600 hover:text-[var(--meritly-green-dark)]"
+            className="-ml-2 shrink-0 gap-1.5 text-slate-600 hover:text-indigo-800"
           >
             <ArrowLeft className="size-4" />
             Back

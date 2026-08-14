@@ -12,7 +12,7 @@ import { OrgSetupAlert } from './org-setup-alert';
 type View = 'sign-in' | 'forgot' | 'update-password' | 'sign-up';
 
 const inputClassName =
-  'w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-900 shadow-sm transition-colors placeholder:text-slate-400 focus:border-[var(--meritly-green)] focus:outline-none focus:ring-2 focus:ring-[var(--meritly-green)]/20 disabled:opacity-60';
+  'w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-900 shadow-sm transition-colors placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 disabled:opacity-60';
 
 function Alert({ variant, children }: { variant: 'error' | 'success'; children: string }) {
   return (
@@ -56,7 +56,7 @@ function PasswordInput({
       />
       <button
         type="button"
-        className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-slate-400 hover:text-slate-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--meritly-green)]/30"
+        className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-slate-400 hover:text-slate-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/30"
         onClick={() => setVisible((v) => !v)}
         aria-label={visible ? 'Hide password' : 'Show password'}
         tabIndex={-1}
@@ -239,7 +239,7 @@ export function LoginPage() {
           <div className="flex justify-end -mt-2">
             <button
               type="button"
-              className="text-sm font-medium text-[var(--meritly-green)] hover:underline underline-offset-2"
+              className="text-sm font-medium text-indigo-600 hover:underline underline-offset-2"
               onClick={() => switchView('forgot')}
             >
               Forgot password?
@@ -281,7 +281,7 @@ export function LoginPage() {
             New to Meritly?{' '}
             <button
               type="button"
-              className="font-medium text-[var(--meritly-green)] hover:underline underline-offset-2"
+              className="font-medium text-indigo-600 hover:underline underline-offset-2"
               onClick={() => switchView('sign-up')}
             >
               Create an account
@@ -296,7 +296,7 @@ export function LoginPage() {
             Remember your password?{' '}
             <button
               type="button"
-              className="font-medium text-[var(--meritly-green)] hover:underline underline-offset-2"
+              className="font-medium text-indigo-600 hover:underline underline-offset-2"
               onClick={() => switchView('sign-in')}
             >
               Back to sign in
@@ -308,7 +308,7 @@ export function LoginPage() {
             Already have an account?{' '}
             <button
               type="button"
-              className="font-medium text-[var(--meritly-green)] hover:underline underline-offset-2"
+              className="font-medium text-indigo-600 hover:underline underline-offset-2"
               onClick={() => switchView('sign-in')}
             >
               Sign in
@@ -319,7 +319,7 @@ export function LoginPage() {
           <>
             <button
               type="button"
-              className="font-medium text-[var(--meritly-green)] hover:underline underline-offset-2"
+              className="font-medium text-indigo-600 hover:underline underline-offset-2"
               onClick={() => switchView('sign-in')}
             >
               Back to sign in

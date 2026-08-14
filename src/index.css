@@ -7,10 +7,10 @@
 
 @layer base {
   :root {
-    /* Primary palette — Meritly green (matches logo) */
-    --app-primary: 21 128 61;
-    --app-primary-light: 34 197 94;
-    --app-primary-dark: 22 101 52;
+    /* Primary palette — indigo (interactive chrome) */
+    --app-primary: 79 70 229;
+    --app-primary-light: 129 140 248;
+    --app-primary-dark: 55 48 163;
     /* Neutral paper/card styling - consistent across app */
     --app-card-bg: #ffffff;
     --app-card-border: rgb(226 232 240); /* slate-200 */
@@ -21,7 +21,7 @@
     --meritly-green-dark: #166534;
     --meritly-green-light: #dcfce7;
     --meritly-green-muted: #f0fdf4;
-    /* UI accent — interactive chrome (tabs, steppers, links, focus). Brand green stays on logo + primary CTAs. */
+    /* UI accent — same indigo as primary chrome */
     --app-accent: 79 70 229;
     --app-accent-dark: 67 56 202;
     --background: oklch(0.99 0.002 264);
@@ -30,19 +30,19 @@
     --card-foreground: oklch(0.21 0.02 264);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.21 0.02 264);
-    --primary: oklch(0.527 0.154 142.5);
+    --primary: oklch(0.51 0.22 277);
     --primary-foreground: oklch(0.985 0 0);
     --secondary: oklch(0.967 0.003 264);
     --secondary-foreground: oklch(0.21 0.02 264);
     --muted: oklch(0.967 0.003 264);
     --muted-foreground: oklch(0.5 0.02 264);
-    --accent: oklch(0.962 0.025 142);
-    --accent-foreground: oklch(0.35 0.1 142);
+    --accent: oklch(0.96 0.03 277);
+    --accent-foreground: oklch(0.4 0.14 277);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.985 0 0);
     --border: oklch(0.922 0.006 264);
     --input: oklch(0.922 0.006 264);
-    --ring: oklch(0.527 0.154 142.5);
+    --ring: oklch(0.51 0.22 277);
     --chart-1: oklch(0.87 0 0);
     --chart-2: oklch(0.556 0 0);
     --chart-3: oklch(0.439 0 0);
@@ -51,12 +51,12 @@
     --radius: 0.625rem;
     --sidebar: oklch(0.985 0 0);
     --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.527 0.154 142.5);
+    --sidebar-primary: oklch(0.51 0.22 277);
     --sidebar-primary-foreground: oklch(0.985 0 0);
     --sidebar-accent: oklch(0.97 0 0);
     --sidebar-accent-foreground: oklch(0.205 0 0);
     --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.527 0.154 142.5);
+    --sidebar-ring: oklch(0.51 0.22 277);
   }
 
   * {
@@ -75,7 +75,7 @@
   }
   .theme {
     --font-heading: var(--font-sans);
-    --font-sans: 'Geist Variable', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
   }
   .dark {
     --background: oklch(0.145 0 0);
@@ -111,7 +111,7 @@
     --sidebar-ring: oklch(0.556 0 0);
   }
   html {
-    font-family: 'Geist Variable', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
   }
 }
 
@@ -125,19 +125,7 @@
   }
 
   .app-btn-primary {
-    @apply px-4 py-2 rounded-lg text-sm font-semibold shadow-md hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-offset-2 transition-all duration-200;
-    background-color: var(--meritly-green);
-    color: white;
-    box-shadow: 0 4px 14px rgb(21 128 61 / 0.25);
-  }
-
-  .app-btn-primary:hover {
-    background-color: var(--meritly-green-dark);
-    box-shadow: 0 6px 20px rgb(21 128 61 / 0.3);
-  }
-
-  .app-btn-primary:focus {
-    --tw-ring-color: rgb(21 128 61 / 0.4);
+    @apply px-4 py-2 bg-indigo-600 text-white rounded-lg text-sm font-semibold shadow-md shadow-indigo-500/25 hover:bg-indigo-700 hover:shadow-lg hover:shadow-indigo-500/30 hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-all duration-200;
   }
 
   .app-btn-secondary {
@@ -207,7 +195,7 @@
     margin: -1.5rem;
     padding: 2rem 1.5rem 3rem;
     background:
-      radial-gradient(ellipse 90% 60% at 50% -10%, rgb(21 128 61 / 0.09), transparent 55%),
+      radial-gradient(ellipse 90% 60% at 50% -10%, rgb(79 70 229 / 0.08), transparent 55%),
       linear-gradient(180deg, #eef2f6 0%, #f8fafc 45%, #f8fafc 100%);
   }
 
@@ -241,15 +229,15 @@
     position: absolute;
     inset: 0 auto 0 0;
     width: 4px;
-    background: var(--meritly-green);
+    background: rgb(79 70 229);
     opacity: 0;
     transition: opacity 0.25s ease;
   }
 
   .import-tile:hover {
-    @apply -translate-y-1 border-green-300/60;
+    @apply -translate-y-1 border-indigo-300/60;
     box-shadow:
-      0 16px 48px rgb(21 128 61 / 0.12),
+      0 16px 48px rgb(79 70 229 / 0.12),
       0 4px 16px rgb(15 23 42 / 0.06);
   }
 
@@ -261,24 +249,24 @@
     @apply flex shrink-0 items-center justify-center rounded-xl transition-all duration-300;
     width: 2.75rem;
     height: 2.75rem;
-    background: var(--meritly-green);
+    background: rgb(79 70 229);
     color: white;
-    box-shadow: 0 4px 14px rgb(21 128 61 / 0.28);
+    box-shadow: 0 4px 14px rgb(79 70 229 / 0.28);
   }
 
   .group:hover .import-tile-icon {
-    background: var(--meritly-green-dark);
+    background: rgb(67 56 202);
     transform: scale(1.06);
-    box-shadow: 0 8px 22px rgb(21 128 61 / 0.38);
+    box-shadow: 0 8px 22px rgb(79 70 229 / 0.38);
   }
 
   .import-tile-cta {
     @apply inline-flex items-center gap-1 text-xs font-semibold transition-colors sm:text-sm;
-    color: var(--meritly-green);
+    color: rgb(79 70 229);
   }
 
   .group:hover .import-tile-cta {
-    color: var(--meritly-green-dark);
+    color: rgb(67 56 202);
   }
 
   .import-tile-footer {
@@ -287,11 +275,11 @@
 
   .import-template-link {
     @apply font-semibold transition-colors focus:outline-none focus-visible:underline;
-    color: var(--meritly-green);
+    color: rgb(79 70 229);
   }
 
   .import-template-link:hover {
-    color: var(--meritly-green-dark);
+    color: rgb(67 56 202);
   }
 
   /* Upload wizard — matches import hub */
@@ -323,13 +311,13 @@
   }
 
   .import-wizard-step-dot--active {
-    background-color: var(--meritly-green);
+    background-color: rgb(79 70 229);
     color: white;
-    box-shadow: 0 0 0 3px rgb(220 252 231 / 0.9);
+    box-shadow: 0 0 0 3px rgb(224 231 255 / 0.9);
   }
 
   .import-wizard-step-dot--done {
-    background-color: var(--meritly-green-dark);
+    background-color: rgb(67 56 202);
     color: white;
   }
 
@@ -350,8 +338,8 @@
   }
 
   .sidebar-nav-active {
-    @apply bg-slate-100 font-semibold text-slate-900;
-    box-shadow: inset 3px 0 0 0 rgb(71 85 105); /* slate-600 — location, not brand */
+    @apply bg-indigo-50 font-medium text-indigo-900;
+    box-shadow: inset 3px 0 0 0 rgb(79 70 229);
   }
 
   .app-link {
